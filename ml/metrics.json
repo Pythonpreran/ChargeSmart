@@ -1,0 +1,24 @@
+{
+  "dataset": "ST-EVCDP (Shenzhen) \u2014 247 real public charging stations, 30 days @ 5-min",
+  "n_stations": 247,
+  "train_rows": 137579,
+  "test_rows": 34333,
+  "target": "next-hour station occupancy rate (0-1)",
+  "model": {
+    "type": "XGBoost regressor",
+    "mae": 0.023264224132270046,
+    "rmse": 0.038671140289343126,
+    "mae_pct_points": 2.33
+  },
+  "baseline_persistence": {
+    "mae": 0.0292244091535338,
+    "rmse": 0.05454995454898813
+  },
+  "baseline_daily_naive": {
+    "mae": 0.06460947484068923,
+    "rmse": 0.09765287771920128
+  },
+  "improvement_over_persistence_pct": 20.4,
+  "improvement_over_daily_naive_pct": 64.0,
+  "busy_state_accuracy": 99.6
+}
